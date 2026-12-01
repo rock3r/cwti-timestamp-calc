@@ -5,13 +5,18 @@
   "private": true,
   "repository": "https://github.com/rock3r/cwti-timestamp-calc",
   "license": "MIT",
+  "packageManager": "pnpm@10.34.9",
   "stackblitz": {
-    "startCommand": "npm start"
+    "installDependencies": false,
+    "startCommand": "npx --yes pnpm@10.34.9 --ignore-pnpmfile install && npx --yes pnpm@10.34.9 start"
   },
   "scripts": {
     "start": "sirv --dev --no-clear --port 3000"
   },
   "devDependencies": {
     "sirv-cli": "^2.0.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": []
   }
 }
